@@ -1,0 +1,119 @@
+{
+  "schema_version": "2.0.0-qiaomu-lite",
+  "generated_at": "2026-12-07",
+  "package": {
+    "name": "qiaomu-happywan-prompt",
+    "version": "1.0.0",
+    "owner": "Qiaomu",
+    "maturity_tier": "production",
+    "lifecycle_stage": "production",
+    "upstream_inspiration": null,
+    "upstream_sync": {}
+  },
+  "intent": {
+    "description": "Write, reverse-engineer, optimize, and audit professional video generation prompts specifically for HappyWan (including 2-45s single-take long shots, multi-angle camera choreography, Omni-Reference up to 50 images, native audio/foley direction, and content-moderation-safe rewrites). Use when the user asks to create HappyWan prompts, design 45s one-take action/comedy/narrative scripts, reverse-engineer prompts from video clips, or adapt multi-reference prompts for HappyWan. Excludes: video editing or extending an existing video (route to Seedance 2.5), general video editing scripts (FFmpeg/HyperFrames), standalone image generation, or pure text translation.\n",
+    "job_to_be_done": "Write, reverse-engineer, optimize, and audit professional video generation prompts specifically for HappyWan (including 2-45s single-take long shots, multi-angle camera choreography, Omni-Reference up to 50 images, native audio/foley direction, and content-moderation-safe rewrites). Use when the user asks to create HappyWan prompts, design 45s one-take action/comedy/narrative scripts, reverse-engineer prompts from video clips, or adapt multi-reference prompts for HappyWan. Excludes: video editing or extending an existing video (route to Seedance 2.5), general video editing scripts (FFmpeg/HyperFrames), standalone image generation, or pure text translation.\n",
+    "target_users": [
+      "Qiaomu operator"
+    ],
+    "inputs": [],
+    "outputs": [],
+    "exclusions": [],
+    "qiaomu_defaults": {
+      "skill_name_prefix": "qiaomu-",
+      "max_preferred_hyphen_parts": 3,
+      "copyright": "Copyright (c) 向阳乔木",
+      "x": "https://x.com/vista8",
+      "github": "https://github.com/joeseesun/"
+    }
+  },
+  "triggers": {
+    "should_trigger": [
+      "帮我写一个 HappyWan 45 秒一镜到底武侠打斗提示词",
+      "分析这段视频并逆推出 HappyWan 的提示词",
+      "Optimize this HappyWan prompt for better camera movement and 45s single-take choreography",
+      "我要用 HappyWan 的 50 张参考图功能拍一组连续招式，提示词怎么写",
+      "Create a HappyWan prompt with moderation-safe visual equivalents for sci-fi action comedy"
+    ],
+    "should_not_trigger": [
+      "用 ffmpeg 把这个 mp4 视频切成两个 20M 以内的片段",
+      "用 Midjourney 画一张赛博朋克风格的公众号封面图",
+      "把这篇文章翻译成英文"
+    ],
+    "near_neighbor": [
+      "帮我把这段已有的视频往后延长 10 秒并替换主角衣服",
+      "用 HyperFrames 写一个带字幕的产品发布视频代码"
+    ]
+  },
+  "workflow": {
+    "router_rules": [],
+    "compact_workflow": [],
+    "gate_ladder": [],
+    "output_contract": []
+  },
+  "resources": {
+    "references": [
+      "references/cinematic-camera-glossary.md",
+      "references/happywan-contract.md",
+      "references/timeline-patterns.md"
+    ],
+    "scripts": [],
+    "evals": [
+      "evals/trigger_cases.json"
+    ],
+    "reports": [
+      "reports/creation-handoff.md",
+      "reports/prior-art-research.md"
+    ]
+  },
+  "portability": {
+    "canonical_format": "agent-skills",
+    "adapter_targets": [
+      "openai",
+      "claude",
+      "generic",
+      "agent-skills-compatible"
+    ],
+    "activation": {
+      "mode": "manual",
+      "paths": []
+    },
+    "execution": {
+      "context": "inline",
+      "shell": "bash"
+    },
+    "trust": {
+      "source_tier": "local",
+      "remote_inline_execution": "forbid",
+      "generated_public_claims": "evidence-bound"
+    },
+    "permissions": {
+      "network": "none required during normal prompt authoring; optional web research only if user asks",
+      "file_write": "none unless user requests saving prompts to a file",
+      "subprocess": "none",
+      "interactive": "none"
+    },
+    "degradation": {}
+  },
+  "gates": {
+    "scaffold": [
+      "SKILL.md frontmatter",
+      "README hook and natural trigger examples",
+      "clear exclusions"
+    ],
+    "production": [
+      "agents/interface.yaml",
+      "evals/trigger_cases.json",
+      "reports/prior-art-research.md",
+      "references/happywan-contract.md",
+      "references/cinematic-camera-glossary.md",
+      "references/timeline-patterns.md"
+    ]
+  },
+  "evidence_boundary": {
+    "generated_reports_are_evidence": true,
+    "planned_work_is_evidence": false,
+    "missing_external_or_human_evidence_label": "missing evidence",
+    "public_claim_policy": "claim only what local validation, install proof, human review, or provider-backed evidence actually supports"
+  }
+}

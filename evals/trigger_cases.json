@@ -1,0 +1,79 @@
+{
+  "recommended_threshold": 0.34,
+  "description_required_concepts": [
+    "happywan",
+    "prompt",
+    "video_action"
+  ],
+  "positive_concepts": {
+    "happywan": [
+      "happywan",
+      "45s",
+      "45秒",
+      "omni-reference",
+      "一镜到底"
+    ],
+    "prompt": [
+      "prompt",
+      "prompts",
+      "提示词",
+      "逆推",
+      "脚本"
+    ],
+    "video_action": [
+      "video",
+      "camera",
+      "cinematic",
+      "视频",
+      "运镜",
+      "打斗",
+      "分镜"
+    ]
+  },
+  "should_trigger": [
+    {
+      "text": "帮我写一个 HappyWan 45 秒一镜到底武侠打斗提示词",
+      "family": "cn_45s_action"
+    },
+    {
+      "text": "分析这段视频并逆推出 HappyWan 的提示词",
+      "family": "cn_reverse_prompt"
+    },
+    {
+      "text": "Optimize this HappyWan prompt for better camera movement and 45s single-take choreography",
+      "family": "en_optimize_camera"
+    },
+    {
+      "text": "我要用 HappyWan 的 50 张参考图功能拍一组连续招式，提示词怎么写",
+      "family": "cn_omni_reference"
+    },
+    {
+      "text": "Create a HappyWan prompt with moderation-safe visual equivalents for sci-fi action comedy",
+      "family": "en_safe_rewrite"
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "text": "用 ffmpeg 把这个 mp4 视频切成两个 20M 以内的片段",
+      "family": "ffmpeg_split"
+    },
+    {
+      "text": "用 Midjourney 画一张赛博朋克风格的公众号封面图",
+      "family": "image_generation"
+    },
+    {
+      "text": "把这篇文章翻译成英文",
+      "family": "translation_only"
+    }
+  ],
+  "near_neighbor": [
+    {
+      "text": "帮我把这段已有的视频往后延长 10 秒并替换主角衣服",
+      "family": "video_edit_extend_seedance"
+    },
+    {
+      "text": "用 HyperFrames 写一个带字幕的产品发布视频代码",
+      "family": "hyperframes_code"
+    }
+  ]
+}

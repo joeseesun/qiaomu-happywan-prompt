@@ -1,0 +1,150 @@
+{
+  "ok": true,
+  "threshold": 0.34,
+  "description_concepts": [
+    "happywan",
+    "prompt",
+    "video_action"
+  ],
+  "missing_description_concepts": [],
+  "summary": {
+    "total": 10,
+    "passed": 10,
+    "false_positive": 0,
+    "false_negative": 0,
+    "pass_rate": 1.0
+  },
+  "failures": [],
+  "results": {
+    "should_trigger": [
+      {
+        "prompt": "帮我写一个 HappyWan 45 秒一镜到底武侠打斗提示词",
+        "family": "cn_45s_action",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 1.0,
+        "matched_concepts": [
+          "happywan",
+          "prompt",
+          "video_action"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "分析这段视频并逆推出 HappyWan 的提示词",
+        "family": "cn_reverse_prompt",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 1.0,
+        "matched_concepts": [
+          "happywan",
+          "prompt",
+          "video_action"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "Optimize this HappyWan prompt for better camera movement and 45s single-take choreography",
+        "family": "en_optimize_camera",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 1.0,
+        "matched_concepts": [
+          "happywan",
+          "prompt",
+          "video_action"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "我要用 HappyWan 的 50 张参考图功能拍一组连续招式，提示词怎么写",
+        "family": "cn_omni_reference",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 0.667,
+        "matched_concepts": [
+          "happywan",
+          "prompt"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "Create a HappyWan prompt with moderation-safe visual equivalents for sci-fi action comedy",
+        "family": "en_safe_rewrite",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 0.667,
+        "matched_concepts": [
+          "happywan",
+          "prompt"
+        ],
+        "negative_pattern": null
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "用 ffmpeg 把这个 mp4 视频切成两个 20M 以内的片段",
+        "family": "ffmpeg_split",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.333,
+        "matched_concepts": [
+          "video_action"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "用 Midjourney 画一张赛博朋克风格的公众号封面图",
+        "family": "image_generation",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.0,
+        "matched_concepts": [],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "把这篇文章翻译成英文",
+        "family": "translation_only",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.0,
+        "matched_concepts": [],
+        "negative_pattern": null
+      }
+    ],
+    "near_neighbor": [
+      {
+        "prompt": "帮我把这段已有的视频往后延长 10 秒并替换主角衣服",
+        "family": "video_edit_extend_seedance",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.333,
+        "matched_concepts": [
+          "video_action"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "用 HyperFrames 写一个带字幕的产品发布视频代码",
+        "family": "hyperframes_code",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.333,
+        "matched_concepts": [
+          "video_action"
+        ],
+        "negative_pattern": null
+      }
+    ]
+  }
+}

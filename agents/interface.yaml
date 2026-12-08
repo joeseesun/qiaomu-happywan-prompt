@@ -1,0 +1,43 @@
+interface:
+  display_name: "Qiaomu HappyWan Prompt"
+  short_description: "Craft, reverse-engineer, and optimize 2-45s cinematic video prompts for HappyWan"
+  default_prompt: "Use $qiaomu-happywan-prompt to craft, reverse-engineer, or optimize HappyWan video generation prompts (2-45s one-take choreography, multi-angle camera shifts, prop lifecycle closure, Omni-Reference binding, and moderation-safe equivalents). Respect HappyWan boundaries: route existing-video edits and extensions to Seedance 2.5, never mix frame mode with reference materials, and provide a moderation-safe visual equivalent whenever well-known IPs or sensitive entities appear."
+  examples:
+    - "帮我写一个 HappyWan 45 秒一镜到底武侠打斗提示词"
+    - "分析这段视频并逆推出 HappyWan 提示词"
+    - "优化这个 HappyWan 提示词，让运镜和打斗更精彩"
+    - "我想用 HappyWan 的多图参考模式生成连续招式打斗，提示词怎么写"
+compatibility:
+  canonical_format: "agent-skills"
+  adapter_targets:
+    - "openai"
+    - "claude"
+    - "generic"
+    - "agent-skills-compatible"
+  activation:
+    mode: "manual"
+    paths: []
+  execution:
+    context: "inline"
+    shell: "bash"
+  trust:
+    source_tier: "local"
+    remote_inline_execution: "forbid"
+    generated_public_claims: "evidence-bound"
+  permissions:
+    network: "none required during normal prompt authoring; optional web research only if user asks"
+    file_write: "none unless user requests saving prompts to a file"
+    subprocess: "none"
+    interactive: "none"
+gates:
+  scaffold:
+    - "SKILL.md frontmatter"
+    - "README hook and natural trigger examples"
+    - "clear exclusions"
+  production:
+    - "agents/interface.yaml"
+    - "evals/trigger_cases.json"
+    - "reports/prior-art-research.md"
+    - "references/happywan-contract.md"
+    - "references/cinematic-camera-glossary.md"
+    - "references/timeline-patterns.md"
