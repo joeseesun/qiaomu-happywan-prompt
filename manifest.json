@@ -1,8 +1,8 @@
 {
   "name": "qiaomu-happywan-prompt",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "owner": "Qiaomu",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "status": "active",
   "maturity_tier": "production",
   "lifecycle_stage": "production",
@@ -23,13 +23,15 @@
   "factory_components": [
     "references",
     "evals",
-    "reports"
+    "reports",
+    "tests"
   ],
   "release_gates": [
     "prior_art_research",
     "creation_handoff",
     "validate_skill",
     "export_skill_ir",
-    "trigger_eval"
+    "trigger_eval",
+    "unit_tests"
   ]
 }
