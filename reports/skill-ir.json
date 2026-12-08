@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0.0-qiaomu-lite",
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-08",
   "package": {
     "name": "qiaomu-happywan-prompt",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "owner": "Qiaomu",
     "maturity_tier": "production",
     "lifecycle_stage": "production",
@@ -63,7 +63,9 @@
     ],
     "reports": [
       "reports/creation-handoff.md",
-      "reports/prior-art-research.md"
+      "reports/prior-art-research.md",
+      "reports/skill-ir.json",
+      "reports/trigger-eval.json"
     ]
   },
   "portability": {

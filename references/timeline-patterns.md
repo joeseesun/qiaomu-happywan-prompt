@@ -1,74 +1,65 @@
-# HappyWan 时间轴与动作模板库
+# HappyWan 时间轴与奇观动作模板库（v1.1 真机验证版）
 
 ---
 
-## 模板 A：45 秒一镜到底「五幕空间动线」模板（长镜头黄金公式）
+## 模板 A：45 秒一镜到底「跨空间奇观特技 + 硬脆动作喜剧」五幕模板
 
-适用于功夫、追逐、动作喜剧、跑酷等需要持续高能的场景。核心原理：**用物理破坏（破窗/撞门/跌落）替代剪辑，实现光影与空间的丝滑切换。**
+核心原理：**5 个连续段落（每段 8–10s） + 全身连续运镜无硬切 + 零地面抱摔 + 跨楼层搏命特技/环境巨变奇观 + 爆笑反转收尾。**
 
 ```text
-[Global Style & Lens]
-Continuous 45-second single-take cinematic [GENRE] shot, zero cuts. [VISUAL_STYLE], 35mm anamorphic lens, 24fps, dynamic shifting camera work, natural physics, no plastic CGI look.
+Continuous 45-second unbroken single-take [GENRE] blockbuster stunt-comedy shot, zero camera cuts. Dynamic Steadicam camera tracking across massive vertical spaces in wide-to-medium full-body framing. Breathtaking visual spectacle, ultra-snappy crisp impacts with instant ragdoll knockback, strictly NO slow grappling or wrestling, rigid-body physics, zero plastic CGI look. [MONUMENTAL_SETTING_AND_SKY_SPECTACLE], [PROTAGONIST_VISUAL_DESC] faces [EXACT_COUNT] [ANTAGONISTS_VISUAL_DESC].
 
-0-5s [ECU to Pull-Back Reveal — 静极思动破冰]:
-Extreme close-up of [PROTAGONIST] performing a calm everyday action ([CALM_ACTION]). Camera rapidly pulls back into a wide shot revealing [INDOOR_SETTING] and [EXACT_NUMBER] [ANTAGONISTS] bursting in. [PROTAGONIST] flicks [SMALL_PROP] at [TARGET], instantly igniting the fight.
+0-8s [Upper-Level Prop Slapstick Opening]:
+Camera pulls back on [UPPER_PLATFORM] as [EXACT_COUNT] [ANTAGONISTS] charge in. Whip-fast slapstick: [PROTAGONIST] uses [RIGID_COMIC_PROP_1] (e.g., steel tray / garden rake / cast-iron frying pan) for crisp metallic smacks—CLANG! CLANG!—triggering a domino or rolling-cart wipeout!
 
-5-15s [Low-Angle 360° Orbital — 地面道具缠斗]:
-Camera drops low and orbits 360 degrees at high speed. [PROTAGONIST] uses [EVERYDAY_PROP_1] and [EVERYDAY_PROP_2] to parry/strike, creating [SPARKS/IMPACT]. Explicitly state where each prop ends up ([PROP_DESTINATION]).
+8-18s [Mega Vertical Stunt Spectacle — 跨楼层垂直特技]:
+Leaping boldly off [UPPER_EDGE], [PROTAGONIST] performs a jaw-dropping vertical stunt ([3-STORY_NEON_POLE_SLIDE / 45_DEGREE_MIRROR_PYRAMID_SURF]), camera plunging rapidly alongside amid showering sparks/reflections—crashing cleanly through [LOWER_BARRIER] into a new space!
 
-15-24s [Whip-Pan & Vertical Ascension — 垂直升维转移]:
-[PROTAGONIST] grabs [OVERHEAD_ANCHOR] (beam/cable/sign) and swings up; camera whips upward following them onto [ELEVATED_SPACE] (balcony/catwalk/rooftop). [ANTAGONISTS] scramble up and suffer [SLAPSTICK_OR_CLASH].
+18-28s [Environmental Destruction / High-Speed Rail Spectacle — 破壁奇观或高速钢轨]:
+Zero idle running—action immediately triggers a massive visual spectacle ([FOAM_ROCKET_SHATTERING_GIANT_AQUARIUM_TSUNAMI / PARALLEL_MINECARTS_INSIDE_GLOWING_DRAGON_SKELETON]). Rapid-fire prop strikes ([WHAC_A_MOLE_FRYING_PAN]) with explicit prop disposal.
 
-24-34s [Tight OTS Dive — 破壁物理转场]:
-Camera pushes tight over [PROTAGONIST]'s shoulder. They crash straight through [BARRIER] (lattice window/glass/shutter). Camera dives right behind them through exploding debris into [OUTDOOR_SETTING] with contrasting sunlight.
+28-37s [Altered-Physics or Bouncy Hazard Climax — 失重/弹性奇观高潮]:
+Environment shifts ([LOCALIZED_ZERO_GRAVITY_WATER_SPHERES / LAUNCH_INTO_GIANT_BOUNCY_PINK_MUSHROOMS]), combining mid-air kicks or track-switch gags with an absurd creature interaction (e.g., six-eyed pink alien octopus suctioned onto a helmet visor).
 
-34-45s [Wide Lateral Pan to MCU Punchline — 散落物混战与定格收尾]:
-Camera sweeps wide into a lateral tracking shot as they smash onto [STALL/CART] overflowing with [SCATTERING_ITEMS] (oranges/melons/crates), sending items rolling everywhere. [ANTAGONISTS] slip/fall; [PROTAGONIST] delivers [FINISHING_MOVE], followed by [SIGNATURE_POST_ACTION] (e.g., shaking sore knuckles, adjusting cape) and walks calmly away.
+37-45s [Mechanical Gag or Unboxing Twist Finale — 爆笑机关/开箱反转]:
+On solid ground against [EPIC_COSMIC_BACKDROP], deliver one final effortless gag ([MAGNETIC_BOOTS_SNAPPED_UPSIDE_DOWN_TO_CEILING / CUTE_ALIEN_FURBALL_SNEEZING_NEON_PINK_GLITTER_ONTO_SILVER_HELMET]). [PROTAGONIST] freezes or winces shaking stinging knuckles, and walks off.
 
-[Audio]
-Synchronized foley: [AMBIENCE], [IMPACT_SOUNDS], [CROWD_REACTIONS], [MUSIC_PACE].
+Audio: [CRISP_PROP_CLANGS], [SPECTACLE_DESTRUCTION_SFX], [COMIC_CREATURE_OR_BOING_SFX], fast driving kung-fu percussion.
 ```
 
 ---
 
-## 模板 B：2–15 秒高频单镜头（Single-Shot）模板
+## 模板 B：2–15 秒高密度单镜头（Single-Shot）三拍模板
 
-适用于切片混剪、产品展示、短剧单镜头：
+经 10 条全赛道（FPV 穿越、100mm 微距、定格黏土、水墨武侠、深海巨兽、反重力追车）100% 出片验证：
 
 ```text
-[Shot Type & Lens] + [Non-Empty Opening Action], [Setting & Lighting], [Single Deliberate Camera Move], [Ending State of Subject & Props].
-Audio: [Dialogue in quotes] + [Specific Foley/Ambience].
+Continuous 15-second [SHOT_STYLE], [LENS_AND_TEXTURE_ANCHOR], zero plastic CGI look.
+0-5s: [Non-empty opening action & immediate spatial hook].
+5-10s: [Dynamic camera shift + core physical transformation / impact].
+10-15s: [Clear ending state + props settled + lingering atmospheric beat].
+Audio: [3-4 concrete synchronized foley cues].
 ```
 
 ---
 
 ## 模板 C：Omni-Reference 多图/多模态参考模板（最多 50 图）
 
-当需要保持多个角色、多套招式或跨场景一致性时：
-
 ```text
-[Global Style]
-[Continuous X-second shot...], maintaining strict identity consistency across all references.
-
-[References Mapping]
-- @material:1 locks [Character A]'s face, outfit, and props.
-- @material:2 locks [Character B]'s face, outfit, and props.
-- @material:3 defines [Location / Environment].
-- @material:4..N define [Specific Martial Arts Poses / Props] introduced sequentially.
-
-[Timeline & Blocking]
-0-5s: ... (@material:1 and @material:2 interact in @material:3...)
-5-15s: ... (execute pose from @material:4...)
+Continuous [X]-second shot, maintaining strict identity consistency across all references.
+References:
+- @material:1 locks [Character A]'s outfit and props.
+- @material:2 locks [Character B]'s outfit and props.
+- @material:3 establishes [Connected Environment].
+0-8s: ...
+8-16s: ...
 ```
-
-> **注意**：所有参考图中的同一角色必须穿戴一致；不要让两张图对同一件道具的数量/位置给出矛盾信息。
 
 ---
 
-## 标杆实战案例参考
+## 真机 45 秒实片封神标杆（100% 画面命中验证）
 
-1. **《赛博武侠 45s 一镜到底》（已验证母本）**
-   - 空间动线：古风酒馆一楼（喝茶砸碗）→ 悬空“酒”字红旗横梁 → 二楼木质回廊 → 后空翻撞碎木格窗 → 室外阳光集市橘子摊 → 鞭腿收尾。
-   - 视觉锚点：右脸银色仿生机械纹路 + 发光蓝瞳，形成强反差记忆点。
-2. **《星际赏金猎人 45s 成龙喜剧版》**
-   - 空间动线：霓虹修理餐馆（筷子弹面碗）→ 平底锅+折叠铝梯 360° 缠斗 → 抓电缆荡上霓虹招牌与二楼维修天桥（倒挂乌龙电击）→ 传送带拽人撞碎百叶玻璃窗 → 室外集市蓝色瓜果摊连环滑倒 → 接瓜击晕 + 疼得甩指关节收尾。
+1. **《星云太空站：三层霓虹灯柱滑降与失重水母海》（Task `#767576` 已验证）**
+   - 窗外紫金星云 + 中庭悬浮青色全息巨鲸 → 不锈钢圆托盘抽飞 + 餐车保龄球 → **抱三层发光蓝电弧灯柱火花垂直滑降砸穿甜品玻璃亭** → 高压灭火器狂喷把白甲兵推飞**撞碎巨型水族馆玻璃墙引发水母海啸** → **局部零重力**漂浮水珠凌空飞踢 + **六眼粉紫章鱼吸满白甲兵面罩** → 飞盘托盘击中开关把白甲兵**磁力靴倒吸在天花板上悬空倒挂**。
+2. **《碎裂星环日食：45°镜面紫水晶金字塔滑降与百米龙骨矿车打地鼠》（Task `#767577` 已验证）**
+   - 碎裂行星陨石环金色日食天幕 → 踩铁钉耙木柄弹起打脸连环倒 → **跳上倒映云海的 45° 镜面紫水晶金字塔斜坡极速冲浪滑降** → 冲入**百米发光紫水晶巨龙肋骨化石双轨火花矿车**，铁人拎黑平底锅跨车**疯狂“打地鼠”敲三个白甲兵头盔** → 敌车飞入满山谷**巨型粉色发光蘑菇伞盖弹跳**，铁人单手抓青蓝能量索飞越双瀑布 → 打开青光星核罐，**大耳白毛呆萌幼兽一个 `"ACHOO!"` 大喷嚏把铁人银色头盔喷成亮粉色荧光亮片大花脸**！

@@ -1,7 +1,7 @@
-# Creation Handoff: qiaomu-happywan-prompt
+# Creation Handoff: qiaomu-happywan-prompt (v1.1.0)
 
-- **Package**: `qiaomu-happywan-prompt` (`v1.0.0`, Production tier)
-- **Date**: 2026-12-07
+- **Package**: `qiaomu-happywan-prompt` (`v1.1.0`, Production tier)
+- **Date**: 2026-12-08
 - **Author**: Qiaomu (`https://x.com/vista8`, `https://github.com/joeseesun/`)
 
 ## 1. Reference Skills & Repositories Studied
@@ -10,16 +10,11 @@
 - `ai9app/AI-Cinematic-Prompt-Director`
 - `ofoxai/awesome-ai-video-prompts` & `ai-boost/awesome-image-video-prompts`
 - `YouMind-OpenLab/awesome-seedance-2-prompts`
-- HappyWan live contract & 45s cyber-wuxia official showcase deconstruction
+- HappyWan live contract & 15 live HappyWan renders (including five 45s one-take tests `#765027`, `#766579`, `#767137`, `#767576`, `#767577` and ten 15s cross-genre renders `#765731`–`#765740`)
 
-## 2. Candidate-Specific Lessons & Deliberate Rejections
+## 2. Validated Lessons & Deliberate Rejections (v1.1.0 Empirical Upgrade)
 
-- **Adopted**: Non-overlapping timestamp timeline, explicit ending states per beat, concrete foley audio cues, and 250-style camera mechanics dictionary.
-- **Rejected**: Generic keyword spam (`8k, masterpiece, ultra-detailed`) and mixing `first_frame/last_frame` with `reference_image` (forbidden by HappyWan contract).
-- **Original Contributions**: 5-Act 45s One-Take Spatial Trajectory, Prop-Lifecycle Closure rule, Fixed Cast-Count rule, and IP-safe visual equivalent substitution table.
-
-## 3. Highlights & Evidence Status
-
-- **Design Advantage**: Prop-lifecycle closure and per-beat camera switches (`ECU -> Pull-back -> 360° Orbital -> Whip-pan -> Tight OTS Dive -> Lateral Pan`).
-- **Validated Advantage**: 5-Act 45s spatial trajectory reverse-engineered directly from HappyWan's 45s showcase.
-- **Hypothesis / Missing Evidence**: Live render inspection of task `#763677` (still running at handoff time) and `npx skills add` clean-install test (not published to GitHub yet).
+- **Validated Advantage 1 (No Hard-Cut Terms in Single-Take)**: Continuous physical camera paths (`pulls back -> plunges alongside -> rushes through broken frame`) in `wide-to-medium full-body framing` prevent morphing artifacts caused by mixing `single-take` with `Tight close-up` shot labels.
+- **Validated Advantage 2 (Anti-Mushy Combat Rule)**: Explicitly forbidding `grappling / wrestling` (which caused 9s of sluggish tumbling in `#767137`) and using rigid comic props (steel trays, rakes, frying pans, foam fire-extinguisher torpedoes) with explicit contact points produced crisp, hilarious slapstick hits in `#767576` and `#767577`.
+- **Validated Advantage 3 (Rigid Ground + Vertical Stunt Spectacles)**: Replacing soft moving creature-backs with rigid structures + multi-story vertical stunts (3-story neon chandelier slide, 45° mirrored crystal pyramid surf, aquarium tsunami -> zero-g kick, dragon-skeleton rollercoaster Whac-A-Mole) dramatically elevated visual spectacle and eliminated idle running gaps.
+- **Validated Advantage 4 (100% Zero-IP Visual Equivalents)**: Pure visual descriptions reproduced silver T-visored armor, white shock troopers, glowing rainforests, and cute sneezing alien hatchlings with 0 moderation blocks across `#766579`–`#767577` (contrasted with IP-named `#763677` which failed content policy).

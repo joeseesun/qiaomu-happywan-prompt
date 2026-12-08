@@ -25,7 +25,7 @@ class TestHappyWanPromptSkill(unittest.TestCase):
     def test_manifest_and_trigger_cases(self) -> None:
         manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["name"], "qiaomu-happywan-prompt")
-        self.assertEqual(manifest["version"], "1.0.0")
+        self.assertEqual(manifest["version"], "1.1.0")
 
         cases = json.loads((ROOT / "evals/trigger_cases.json").read_text(encoding="utf-8"))
         self.assertGreaterEqual(len(cases["should_trigger"]), 3)
